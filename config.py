@@ -1,19 +1,16 @@
 CHANNELS = [
-    ('Канал 1', -1004316228498,
-     'https://t.me/+B0IdUlJqOB9lYjFh'),
+    ('Канал 1', -5142647911,
+     'https://t.me/+UOcM-oDnF7tlOGM8'),
 
-    ('Канал 2', '@golden_market_org',
-     'https://t.me/golden_market_org'),
+    ('Канал 2', '-1004429108265',
+     'https://t.me/+gqxSFVXJJuVjNDAx'),
 ]
 
 LINKS = [
-    ('CHAT', 'https://t.me/+qRjuFAsh1FM0Njdh'),
-    ('CHANNEL', 't.me/golden_market_org'),
-    ('PRICE', 'https://t.me/+B0IdUlJqOB9lYjFh'),
-    ('MEGA', 'https://mgmarket6.at/'),
-    ('AUTOSELL BOT', 'https://t.me/Golden_market_autosellbot'),
-    ('SPAMBOT', 'https://t.me/Gold_spambot'),
-    ('OPERATOR', 'https://t.me/golden_oper'),
+    ('CHAT', 'https://t.me/+JIzdqzGcbtw4NGRh'),
+    ('CHANNEL', 'https://t.me/+gqxSFVXJJuVjNDAx'),
+    ('SPAMBOT', 'https://t.me/Luckymonsterspmbot'),
+    ('OPERATOR', 'https://t.me/luci_oper'),
 ]
 
 WELCOME = 'Добро пожаловать! Выберите нужный раздел.'
