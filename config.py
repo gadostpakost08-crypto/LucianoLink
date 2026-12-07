@@ -7,10 +7,10 @@ CHANNELS = [
 ]
 
 LINKS = [
-    ('CHAT', 'https://t.me/YOUR_CHAT'),
-    ('CHANNEL', 'https://t.me/YOUR_CHANNEL'),
-    ('SPAMBOT', 'https://t.me/YOUR_SPAMBOT'),
-    ('OPERATOR', 'https://t.me/YOUR_OPERATOR'),
+    ('CHAT', 'https://t.me/+MOaWmfxpoLo2YzYx'),
+    ('CHANNEL', 'https://t.me/+KSIYzSi7o2U1OTlh'),
+    ('SPAMBOT', 'https://t.me/Luckymonsterspmbot'),
+    ('OPERATOR', 'https://t.me/luci_oper'),
 ]
 
 WELCOME = 'Добро пожаловать! Выберите нужный раздел.'
