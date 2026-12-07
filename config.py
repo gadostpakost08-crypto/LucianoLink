@@ -1,12 +1,9 @@
 CHANNELS = [
-
-    ('Канал 1', 'https://t.me/+W-VlEnl9u6oyZmUx',
-
-     'https://t.me/+W-VlEnl9u6oyZmUx'),
-
-    ('Канал 2', 'https://t.me/+B0IdUlJqOB9lYjFh',
-
+    ('Канал 1', -1004316228498,
      'https://t.me/+B0IdUlJqOB9lYjFh'),
+
+    ('Канал 2', '@golden_market_org',
+     'https://t.me/golden_market_org'),
 ]
 
 LINKS = [
