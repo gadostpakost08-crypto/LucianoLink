@@ -1,6 +1,6 @@
 CHANNELS = [
-    ('Канал 1', -5142647911,
-     'https://t.me/+UOcM-oDnF7tlOGM8'),
+    ('Канал 1', -1004437727799,
+     'https://t.me/+E4S4DzDEHbxlMjFk'),
 
     ('Канал 2', '-1004429108265',
      'https://t.me/+gqxSFVXJJuVjNDAx'),
