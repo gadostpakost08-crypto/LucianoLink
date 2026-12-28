@@ -7,13 +7,13 @@ CHANNELS = [
 ]
 
 LINKS = [
-    ('CHAT 💬', 'https://t.me/+MOaWmfxpoLo2YzYx'),
-    ('CHANNEL 🗞️', 'https://t.me/+KSIYzSi7o2U1OTlh'),
-    ('SPAMBOT 🤖', 'https://t.me/Luckymonsterspmbot'),
-    ('OPERATOR 🧑‍💻', 'https://t.me/luci_oper'),
-    ('РАБОТА 💰', 'https://t.me/money_kzt'),
-    ('РАБОТА 💸', 'https://t.me/money_kzt')
-    ('РАБОТА 💵', 'https://t.me/money_kzt')
+    ('CHAT', 'https://t.me/+MOaWmfxpoLo2YzYx'),
+    ('CHANNEL', 'https://t.me/+KSIYzSi7o2U1OTlh'),
+    ('SPAMBOT', 'https://t.me/Luckymonsterspmbot'),
+    ('OPERATOR', 'https://t.me/luci_oper'),
+    ('РАБОТА', 'https://t.me/money_kzt'),
+    ('РАБОТА', 'https://t.me/money_kzt')
+    ('РАБОТА', 'https://t.me/money_kzt')
 ]
 
 WELCOME = 'Добро пожаловать! Выберите нужный раздел.'
